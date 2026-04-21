@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Accredian Enterprise Landing Page
 
-## Getting Started
+Production-ready Next.js App Router landing page inspired by an enterprise learning platform, rebuilt with a custom premium UI.
 
-First, run the development server:
+## Setup
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+.
+├── src
+│   ├── app
+│   │   ├── api
+│   │   │   └── lead
+│   │   │       └── route.js
+│   │   ├── layout.jsx
+│   │   ├── page.jsx
+│   │   └── favicon.ico
+│   ├── components
+│   │   ├── CTA.jsx
+│   │   ├── Companies.jsx
+│   │   ├── Features.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Hero.jsx
+│   │   └── Navbar.jsx
+│   └── styles
+│       └── globals.css
+├── public
+├── tailwind.config.js
+├── postcss.config.mjs
+└── package.json
+```
 
-## Learn More
+## AI Usage
 
-To learn more about Next.js, take a look at the following resources:
+AI was used to accelerate component scaffolding, layout ideation, copy drafting, and initial styling passes. Final structure, responsive behavior, accessibility details, API integration, and production cleanup were refined inside the project for a cohesive deploy-ready result.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Improvements
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Upgraded the visual design with a richer gradient hero, premium typography, glassmorphism accents, and stronger spacing rhythm.
+- Reworked the feature cards with smoother hover states, elevated shadows, and more structured enterprise-focused content.
+- Added a polished CTA form with loading, success, and error states connected to a working App Router API route.
+- Improved responsiveness, section hierarchy, semantic markup, and deploy readiness for Vercel.
